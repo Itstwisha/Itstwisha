@@ -19,6 +19,22 @@ I focus on **realistic, SOC-style projects** rather than academic demos.
 
 ##  Featured Projects
 
+### [Risk Analyst GPT](https://github.com/Itstwisha/compliancegpt)
+AI-powered vulnerability risk analyst using Claude AI
+- Intelligent risk prioritization with business context
+- Compliance mapping (PCI-DSS, SOC 2, ISO 27001, NIST)
+- Automated business impact assessment
+
+---
+
+### [ComplianceGuard](https://github.com/Itstwisha/complianceguard)
+Automated security compliance scanner
+- CIS Benchmark automation for macOS
+- Real-time compliance scoring
+- Framework mapping (NIST CSF, ISO 27001)
+
+---
+
 ###  Threat Intelligence Correlation Engine
 
 * Enriches security alerts with threat intelligence
@@ -29,17 +45,6 @@ I focus on **realistic, SOC-style projects** rather than academic demos.
 
 🔗 [https://github.com/Itstwisha/threat-intel-correlation-engine](https://github.com/Itstwisha/threat-intel-correlation-engine)
 
----
-
-###  SOC Incident Response & Playbook Engine
-
-* Classifies incidents based on risk and context
-* Maps alerts to predefined SOC response playbooks
-* Simulates containment actions and incident timelines
-* Generates executive-ready incident reports
-* Visualized through an Incident Response dashboard
-
-🔗 [https://github.com/Itstwisha/soc-incident-response-playbook-engine](https://github.com/Itstwisha/soc-incident-response-playbook-engine)
 
 ---
 
